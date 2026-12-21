@@ -326,3 +326,33 @@ header.top.stuck{box-shadow:0 8px 20px -16px rgba(20,33,29,.45)}
 }
 .phero{overflow:hidden}
 @media(max-width:640px){.gallery.cols2{grid-template-columns:1fr 1fr}.cols2 .ph{padding:12px}.cols2 .ph .t{font-size:1rem}.cols2 .ph .k{font-size:.68rem}}
+
+/* ===== pricing cards (rendered from pricing.json at build time) ===== */
+.pricing{background:var(--paper-2)}
+.pricing .lead{margin-bottom:8px}
+.pk-group{margin-top:40px}
+.pk-group>h3{font:700 .78rem var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:14px}
+.pk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:18px;align-items:stretch}
+.pk{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px 24px;display:flex;flex-direction:column}
+.pk.rec{border:2px solid var(--ink);padding:25px 23px 23px}
+.pk .pk-rec{position:absolute;top:-12px;left:20px;background:var(--ink);color:var(--paper);font:700 .7rem var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px}
+.pk h3{font-size:1.25rem;margin-bottom:10px}
+.pk-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;margin-bottom:8px}
+.pk-price small{font-size:.85rem;color:var(--ink-2)}
+.pk-price b{font:600 2.4rem/1 var(--serif);color:var(--ink)}
+.pk-price span{font-size:.95rem;color:var(--ink-2)}
+.pk-tag{color:var(--ink-2);font-size:.95rem;margin-bottom:14px}
+.pk ul{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px}
+.pk li{position:relative;padding-left:20px;font-size:.95rem}
+.pk li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--clay)}
+.pk-note{font-size:.85rem;color:var(--ink-2);margin-bottom:14px}
+.pk .btn{margin-top:auto;min-height:46px;padding:0 18px;font-size:.92rem;width:100%;text-align:center}
+.pk-terms{margin-top:28px;font-size:.92rem;color:var(--ink-2);max-width:46em}
+.pk-terms span{display:block;margin-top:4px}
+.from-line{margin-top:10px;font-size:.95rem}
+.from-line b{font-weight:700}
+.from-line a{font-weight:700;text-underline-offset:4px;color:var(--clay-dark)}
+.svc-main .from-line a{color:var(--clay-soft)}
+.svc-main .from-line{color:#cdd3cb}
+.agency .from-line{margin:6px 0 0}
+@media(max-width:640px){.pk-grid{grid-template-columns:1fr}.pk-price b{font-size:2.1rem}}
