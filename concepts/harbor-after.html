@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>After: Harbor Street Dental (fictional concept)</title>
+<style>
+:root{--b:#1f3f9e;--n:#14224f;--s:#eef2ff;--y:#ffd66b;--t:#46506d}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:16px}body{font:17px/1.55 "Avenir Next","Segoe UI",Arial,sans-serif;color:var(--n);background:#fff}
+.c{background:#14211d;color:#fff;font-size:13px;padding:9px 20px}.c a{color:#f0a07a}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+header .w{display:flex;justify-content:space-between;align-items:center;height:64px}header b{font-size:1.1rem}header a{color:var(--b);font-weight:700;min-height:44px;display:flex;align-items:center}
+.hero{background:var(--s);padding:26px 0 48px}.hero .w{display:grid;gap:26px}
+h1{font-size:clamp(2.1rem,5.4vw,3.5rem);line-height:1.06;letter-spacing:-.03em;text-wrap:balance}h2{font-size:1.7rem;letter-spacing:-.02em;margin-bottom:16px}.hero p{color:var(--t);margin-top:12px;max-width:30em}
+.bk{background:#fff;border-radius:18px;padding:20px;box-shadow:0 20px 40px -24px rgba(20,34,79,.45)}.bk h2{font-size:1.2rem;margin-bottom:10px}
+fieldset{border:0;padding:0;margin-bottom:14px}legend{font-size:.88rem;font-weight:700;margin-bottom:7px;color:var(--t)}.o{display:flex;flex-wrap:wrap;gap:8px}
+.o label{position:relative}.o input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.o span{display:flex;align-items:center;min-height:44px;padding:0 14px;border:1.5px solid #c9d2ee;border-radius:10px;font-size:.95rem;font-weight:600}
+.o input:checked+span{background:var(--b);border-color:var(--b);color:#fff}.o input:focus-visible+span{outline:3px solid var(--y);outline-offset:2px}
+button,.cta{width:100%;min-height:52px;border:0;border-radius:12px;background:var(--b);color:#fff;font-family:inherit;font-size:1.02rem;font-weight:700;cursor:pointer}button:hover{background:#17317d}
+.ok{margin-top:12px;font-weight:600}.sm{font-size:.86rem;color:var(--t);margin-top:10px}
+section{padding:54px 0}.l{list-style:none;padding:0;border-top:1px solid #dbe1f3}.l li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid #dbe1f3}.l span{color:var(--t)}
+.two{display:grid;gap:36px}dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px}dt{font-weight:700}dd{margin:0}.y{background:var(--y)}.y a{color:inherit;font-weight:700}
+@media(min-width:820px){.hero{padding:60px 0 76px}.hero .w{grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}.two{grid-template-columns:1.3fr 1fr}.l li{grid-template-columns:200px 1fr}}
+</style></head><body>
+<div class="c">Concept: the "after". Fictional clinic. <a href="harbor-before.html">See the before</a></div>
+<header><div class="w"><b>Harbor Street Dental</b><a href="#visit">Hours</a></div></header>
+<main><div class="hero"><div class="w"><div><h1>A gentle dentist, this week.</h1><p>Family dentistry on Harbor Street. Pick a time and you're done in 30 seconds.</p></div>
+<form class="bk" id="book"><h2>Book a visit</h2>
+<fieldset><legend>What do you need?</legend><div class="o"><label><input type="radio" name="r" value="check-up" checked><span>Check-up</span></label><label><input type="radio" name="r" value="toothache visit"><span>Toothache</span></label><label><input type="radio" name="r" value="child's visit"><span>Child</span></label></div></fieldset>
+<fieldset><legend>When suits you?</legend><div class="o"><label><input type="radio" name="t" value="Wednesday 9:00"><span>Wed 9:00</span></label><label><input type="radio" name="t" value="Thursday 10:30" checked><span>Thu 10:30</span></label><label><input type="radio" name="t" value="Friday 15:15"><span>Fri 15:15</span></label></div></fieldset>
+<button>Book this time</button><p class="ok" role="status" id="ok"></p><p class="sm">You can change or cancel by text.</p></form></div></div>
+<section><div class="w"><h2>What we do</h2><ul class="l"><li><b>Check-ups &amp; cleaning</b><span>A full look, a clean, and a plain-words plan.</span></li><li><b>Toothache</b><span>We keep times free every day for pain.</span></li><li><b>Children</b><span>First visits are short, and mostly about the chair that moves.</span></li><li><b>Whitening</b><span>We tell you first if it will work on your teeth.</span></li></ul></div></section>
+<section class="y" id="visit"><div class="w two"><div><h2>Nervous? Tell us.</h2><p>Dr. Lena explains each step before it happens and stops when you raise a hand. Write "nervous" when you book and we'll plan extra time.</p></div><div><h2>Hours</h2><dl><dt>Mon to Thu</dt><dd>8:00 to 18:00</dd><dt>Friday</dt><dd>8:00 to 16:00</dd><dt>Weekend</dt><dd>Closed</dd></dl><p style="margin-top:14px"><a href="#book">Book a visit</a></p></div></div></section></main>
+<script>document.getElementById('book').addEventListener('submit',function(e){e.preventDefault();var d=new FormData(this);document.getElementById('ok').textContent='Demo: your '+d.get('r')+' would be booked for '+d.get('t')+'.'})</script>
+</body></html>

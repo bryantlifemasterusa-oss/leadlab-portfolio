@@ -356,3 +356,35 @@ header.top.stuck{box-shadow:0 8px 20px -16px rgba(20,33,29,.45)}
 .svc-main .from-line{color:#cdd3cb}
 .agency .from-line{margin:6px 0 0}
 @media(max-width:640px){.pk-grid{grid-template-columns:1fr}.pk-price b{font-size:2.1rem}}
+
+/* ---- portfolio, December 2026 ---- */
+.ads{background:var(--paper-2)}
+.alt{background:var(--paper-2)}
+.vids figure{max-width:340px}
+.vids.three{grid-template-columns:repeat(3,minmax(0,300px));justify-content:space-between}
+a.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--clay-dark);text-underline-offset:4px;font-size:1rem}
+.svc-main a.lnk{color:var(--clay-soft)}
+.case-top{padding:56px 0 96px}
+.case-grid{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:72px;align-items:center}
+.case-vid video{width:100%;aspect-ratio:9/16;border-radius:22px;background:var(--ink);display:block;box-shadow:0 30px 50px -24px rgba(20,33,29,.45)}
+.case{margin-top:30px}
+.case div{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:16px 0;border-top:1px solid var(--line)}
+.case dt{font-weight:700}
+.case dd{color:var(--ink-2);max-width:36em}
+.webc-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.shots figure:last-child{margin-top:44px}
+.shots img{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);box-shadow:0 20px 40px -24px rgba(20,33,29,.45)}
+.ticks{list-style:none;margin:22px 0 28px}
+.ticks li{padding:10px 0;border-top:1px solid var(--line)}
+.ask{padding:72px 0}
+.ask .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.ask .wrap>div{flex:1 1 420px}
+@media(max-width:960px){.case-grid,.webc-grid{grid-template-columns:1fr;gap:40px}.case-vid{max-width:340px;margin:0 auto;width:100%}}
+@media(max-width:640px){
+  .vids.three{grid-template-columns:1fr 1fr;gap:16px}
+  .vids figcaption{font-size:.86rem}
+  .case-top{padding:28px 0 64px}
+  .case div{grid-template-columns:1fr;gap:2px}
+  .shots{gap:14px}.shots figure:last-child{margin-top:24px}
+}

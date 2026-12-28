@@ -57,6 +57,11 @@
     }
   }
 
+  /* only one video plays at a time */
+  document.addEventListener('play',function(e){
+    [].forEach.call(document.querySelectorAll('video'),function(v){ if(v!==e.target) v.pause(); });
+  },true);
+
   /* ---------- scroll reveal ---------- */
   var els=[].slice.call(document.querySelectorAll('.rv'));
   var steps=document.getElementById('steps');
