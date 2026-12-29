@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>3D product and packaging visuals | LeadLab</title>
-<meta name="description" content="Product renders, packaging mockups and 3D product animation in Blender, from a 3D product and packaging designer.">
+<title>3D and AR product models | LeadLab</title>
+<meta name="description" content="3D models your customers can turn on your website and place in their own room with a phone. Also product renders, packaging mockups and 3D animation.">
 <meta name="theme-color" content="#f4efe6">
-<meta property="og:title" content="3D product and packaging visuals | LeadLab">
-<meta property="og:description" content="Product renders, packaging mockups and 3D product animation in Blender, from a 3D product and packaging designer.">
+<meta property="og:title" content="3D and AR product models | LeadLab">
+<meta property="og:description" content="3D models your customers can turn on your website and place in their own room with a phone. Also product renders, packaging mockups and 3D animation.">
 <meta property="og:image" content="https://bryantlifemasterusa-oss.github.io/leadlab-portfolio/assets/post-concept.jpg">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,24 +21,39 @@
     <a class="logo" href="index.html" aria-label="LeadLab home">Lead<i>Lab</i></a>
     <a class="btn btn-primary nav-cta" href="mailto:bryant.lifemasterusa@gmail.com?subject=Free%20audit%20request&amp;body=Business%20name%3A%0D%0AWebsite%20or%20Instagram%3A%0D%0ACity%3A%0D%0A">Free audit</a>
   </div>
-  <nav class="tabs" aria-label="Services"><div class="wrap"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Portfolio</a></li><li><a href="social.html">Social Media</a></li><li><a href="websites.html">Websites</a></li><li><a href="3d.html" aria-current="page">3D &amp; Product Visuals</a></li><li><a href="video.html">Video</a></li><li><a href="leads.html" class="minor">Lead Lists</a></li></ul></div></nav>
+  <nav class="tabs" aria-label="Services"><div class="wrap"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Portfolio</a></li><li><a href="social.html">Social Media</a></li><li><a href="websites.html">Websites</a></li><li><a href="3d.html" aria-current="page">3D &amp; AR</a></li><li><a href="video.html">Video</a></li><li><a href="leads.html" class="minor">Lead Lists</a></li></ul></div></nav>
 </header>
 <main>
-<section class="phero"><div class="wrap phero-grid">
-    <div><p class="eyebrow rv">3D & product visuals</p><h1 class="rv" style="--d:.05s">Product and packaging visuals, rendered before anything is printed or shipped.</h1>
-      <p class="lead rv" style="--d:.1s">I am a 3D product and packaging designer. I make clean renders, packaging mockups and short animations in Blender for product pages, ads and pitches.</p>
-      <div class="cta-row rv" style="--d:.15s"><a class="btn btn-primary" href="mailto:bryant.lifemasterusa@gmail.com?subject=3D%20%26%20product%20visuals%20enquiry&amp;body=Business%20name%3A%0D%0AWebsite%20or%20Instagram%3A%0D%0ACity%3A%0D%0A">Ask about 3D visuals <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#included">See what's included</a></div></div>
-    <dl class="glance rv" style="--d:.15s"><div><dt>Best for</dt><dd>Product brands, online sellers, makers and startups, agencies that need visuals</dd></div><div><dt>You send me</dt><dd>A brief, dimensions or a dieline, your artwork, and any reference photos</dd></div><div><dt>You get back</dt><dd>Image files (PNG/JPG) and video (MP4), sized for where you will use them</dd></div></dl></div></section><section id="included"><div class="wrap inc-grid">
-    <div><p class="eyebrow rv">What's included</p><h2 class="rv">Visuals that look finished before the product exists.</h2><p class="lead rv" style="--d:.06s">This is where I started. Good visuals make a product look worth the price and help customers trust it.</p>
+<section class="arhero dark"><div class="wrap arhero-grid">
+    <div class="arhero-text"><p class="eyebrow">3D &amp; AR</p>
+      <h1>Let customers see your product in their own room.</h1>
+      <p class="lead">I turn your product into a 3D model. People can turn it around on your website, then use their phone to see it at real size in their own space.</p>
+      <div class="cta-row"><a class="btn btn-primary" href="mailto:bryant.lifemasterusa@gmail.com?subject=3D%20and%20AR%20enquiry&amp;body=Product%3A%0D%0AWebsite%20or%20shop%20link%3A%0D%0ADo%20you%20have%20photos%2C%20drawings%20or%20a%203D%20file%3F%0D%0A">Ask about 3D and AR <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#included">See what's included</a></div>
+      <div class="ar-qr"><img src="assets/3d/qr-ar.svg" alt="QR code that opens this page on your phone" width="104" height="104">
+        <p><b>Try it in your room.</b> Scan this with your phone, then tap &ldquo;View in your room&rdquo;.</p></div></div>
+    <div class="ar-stage" id="ar">
+      <model-viewer id="arview" src="assets/3d/suitcase.glb" poster="assets/3d/suitcase-poster.webp"
+        alt="Orange four-wheel suitcase with its handle up, as a 3D model you can turn around"
+        ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" camera-controls touch-action="pan-y" disable-zoom
+        camera-orbit="28deg 76deg 100%" min-camera-orbit="auto 40deg auto" max-camera-orbit="auto 95deg auto"
+        environment-image="neutral" exposure="1.05" shadow-intensity="1" shadow-softness=".9" interaction-prompt="none">
+        <span slot="ar-button" hidden></span>
+        <div slot="progress-bar" class="ar-bar" aria-hidden="true"><i></i></div>
+      </model-viewer>
+      <button type="button" class="btn btn-primary ar-btn" id="argo" hidden>View in your room</button>
+      <div class="ar-tools"><span class="ar-hint" id="arhint">Drag to turn it</span>
+        <div class="sws" role="group" aria-label="Suitcase color"><button type="button" class="sw" data-color="" aria-pressed="true" style="--c:#ffb300"><span class="sr">Orange</span></button><button type="button" class="sw" data-color="#1f5a3c" aria-pressed="false" style="--c:#1f5a3c"><span class="sr">Forest</span></button><button type="button" class="sw" data-color="#b5421e" aria-pressed="false" style="--c:#b5421e"><span class="sr">Clay</span></button><button type="button" class="sw" data-color="#e9dfc9" aria-pressed="false" style="--c:#e9dfc9"><span class="sr">Cream</span></button><button type="button" class="sw" data-color="#23282b" aria-pressed="false" style="--c:#23282b"><span class="sr">Ink</span></button></div></div>
+    </div></div></section><section id="included"><div class="wrap inc-grid">
+    <div><p class="eyebrow rv">What's included</p><h2 class="rv">3D that people can turn, place and trust.</h2><p class="lead rv" style="--d:.06s">This is where I started. Good visuals make a product look worth the price and help customers trust it.</p>
       <div class="best rv" style="--d:.1s"><h3>Who it's for</h3><p>Product brands and online sellers, makers and startups before production, and agencies that need visuals for a client.</p></div></div>
-    <ol class="inc"><li class="rv" style="--d:0.00s"><div><b>Product renders</b><span>Studio-style stills on a clean or scene background, from the angles you need.</span></div></li><li class="rv" style="--d:0.06s"><div><b>Packaging mockups</b><span>Boxes, bottles, pouches and labels with your artwork applied, so you can judge a design before print.</span></div></li><li class="rv" style="--d:0.12s"><div><b>3D product animation</b><span>Turntables and short loops for ads, listings and social media.</span></div></li><li class="rv" style="--d:0.18s"><div><b>Retouching and brand graphics</b><span>Photoshop and Figma finishing, and resizing for each platform.</span></div></li></ol></div></section><section class="how" id="how"><div class="wrap">
+    <ol class="inc"><li class="rv" style="--d:0.00s"><div><b>3D models for web and AR</b><span>One model of your product at its real size, light enough for phones, ready for your website and for AR on iPhone and Android.</span></div></li><li class="rv" style="--d:0.06s"><div><b>Product renders</b><span>Studio-style stills on a clean or scene background, from the angles you need.</span></div></li><li class="rv" style="--d:0.12s"><div><b>Packaging mockups</b><span>Boxes, bottles, pouches and labels with your artwork applied, so you can judge a design before print.</span></div></li><li class="rv" style="--d:0.18s"><div><b>3D product animation</b><span>Turntables and short loops for ads, listings and social media.</span></div></li><li class="rv" style="--d:0.24s"><div><b>Retouching and brand graphics</b><span>Photoshop and Figma finishing, and resizing for each platform.</span></div></li></ol></div></section><section class="how" id="how"><div class="wrap">
     <p class="eyebrow rv">How it works</p>
     <h2 class="rv">From brief to final files.</h2>
     <ol class="steps s4" id="steps"><li class="step rv"><div class="n">1</div><h3>Brief</h3><p>You send what you have: dimensions or a dieline, artwork, references. I ask what I need.</p></li><li class="step rv" style="--d:0.12s"><div class="n">2</div><h3>Rough preview</h3><p>I send a quick preview to check angle, lighting and layout before final rendering.</p></li><li class="step rv" style="--d:0.24s"><div class="n">3</div><h3>Feedback and refine</h3><p>We agree the number of revision rounds up front, then I refine.</p></li><li class="step rv" style="--d:0.36s"><div class="n">4</div><h3>Final files</h3><p>You get finished images or video in the formats you need.</p></li></ol>
   </div></section><section id="work" class="ask"><div class="wrap"><div><p class="eyebrow rv">Work samples</p><h2 class="rv">Ask me for examples close to your product.</h2><p class="lead rv" style="--d:.06s">I am still choosing which 3D work I can show in public. Tell me what you sell, and I will send you what is relevant.</p></div>
     <a class="btn btn-ghost rv" href="mailto:bryant.lifemasterusa@gmail.com?subject=3D%20examples%20request&amp;body=Business%20name%3A%0D%0AWebsite%20or%20Instagram%3A%0D%0ACity%3A%0D%0A">Ask for 3D examples</a></div></section><section id="faq"><div class="wrap faq-grid">
     <div><p class="eyebrow rv">Questions</p><h2 class="rv">Straight answers.</h2><p class="lead rv" style="--d:.08s">Something else? Email me and I will reply myself.</p></div>
-    <div class="rv" style="--d:.1s"><details><summary>What do I need to send?</summary><div class="ans">A short brief, dimensions or a dieline if you have one, your logo or artwork, and a few reference photos or links.</div></details><details><summary>What formats do I get?</summary><div class="ans">PNG or JPG for images, MP4 for video, plus other sizes on request.</div></details><details><summary>Can you work from an existing 3D or CAD file?</summary><div class="ans">Yes, send it. If you do not have one, I can build the model from drawings, photos and measurements.</div></details><details><summary>What does it cost?</summary><div class="ans">It depends on the product and number of views or seconds of animation. You get a quote after the brief, before I start.</div></details></div></div></section><div class="final dark"><div class="wrap"><div class="final-box rv">
+    <div class="rv" style="--d:.1s"><details><summary>How does AR work for my customers?</summary><div class="ans">They open your product page on their phone and tap one button. The camera opens and the product stands in their room at real size. Most newer iPhones and Android phones can do this. On other devices they can still turn the product around in 3D.</div></details><details><summary>Can you put it on my website?</summary><div class="ans">Yes. It runs on most websites and online shops where you can add your own code. I check yours before we start.</div></details><details><summary>What do I need to send?</summary><div class="ans">A short brief, dimensions or a dieline if you have one, your logo or artwork, and a few reference photos or links.</div></details><details><summary>What formats do I get?</summary><div class="ans">GLB and USDZ for web and AR, PNG or JPG for images, MP4 for video, plus other sizes on request.</div></details><details><summary>Can you work from an existing 3D or CAD file?</summary><div class="ans">Yes, send it. If you do not have one, I can build the model from drawings, photos and measurements.</div></details><details><summary>What does it cost?</summary><div class="ans">It depends on the product and number of views or seconds of animation. You get a quote after the brief, before I start.</div></details></div></div></section><div class="final dark"><div class="wrap"><div class="final-box rv">
       <div><h2>Tell me about your product.</h2><p>Send a short brief or a few reference photos. I will tell you what I would make and what it would cost.</p></div>
       <div class="acts"><a class="btn btn-primary" href="mailto:bryant.lifemasterusa@gmail.com?subject=3D%20%26%20product%20visuals%20enquiry&amp;body=What%20I%20need%20visuals%20for%3A%0D%0AProduct%3A%0D%0AWhere%20they%20will%20be%20used%3A%0D%0A">Ask about 3D visuals <span class="arr" aria-hidden="true">→</span></a><small>bryant.lifemasterusa@gmail.com</small></div>
     </div></div></div>
@@ -55,7 +70,34 @@
     </nav>
   </div>
 </footer>
-
+<script type="module" src="assets/3d/model-viewer.min.js"></script>
+<script>
+(function(){
+  var v=document.getElementById('arview'),hint=document.getElementById('arhint'),bar=v.querySelector('.ar-bar'),fill=bar.firstElementChild;
+  var sws=[].slice.call(document.querySelectorAll('.sw')),base={};
+  function say(t){hint.textContent=t}
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){v.setAttribute('auto-rotate','');v.setAttribute('auto-rotate-delay','1500');v.setAttribute('rotation-per-second','14deg')}
+  v.addEventListener('progress',function(e){var p=e.detail.totalProgress;fill.style.transform='scaleX('+p+')';bar.hidden=p===1});
+  v.addEventListener('error',function(){bar.hidden=true;say('The 3D model could not load. Please reload the page.')});
+  v.addEventListener('ar-status',function(e){if(e.detail.status==='failed')say('AR could not start on this phone.')});
+  function paint(b){
+    v.model.materials.forEach(function(m){
+      if(m.name.indexOf('body')!==0)return;
+      var p=m.pbrMetallicRoughness;
+      if(!base[m.name])base[m.name]=p.baseColorFactor.slice();
+      p.setBaseColorFactor(b.dataset.color||base[m.name]);
+    });
+    sws.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+  }
+  sws.forEach(function(b){b.disabled=true;b.addEventListener('click',function(){paint(b)})});
+  var go=document.getElementById('argo');
+  go.addEventListener('click',function(){v.activateAR()});
+  v.addEventListener('load',function(){
+    sws.forEach(function(b){b.disabled=false});
+    setTimeout(function(){go.hidden=!v.canActivateAR},400);
+  });
+})();
+</script>
 <script src="assets/site.js"></script>
 </body>
 </html>
