@@ -409,6 +409,13 @@ a.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;col
 .ar-bar{position:absolute;left:25%;right:25%;bottom:2px;height:4px;border-radius:4px;background:rgba(255,255,255,.25);overflow:hidden}
 .ar-bar[hidden]{display:none}
 .ar-bar i{display:block;height:100%;background:var(--clay-soft);transform:scaleX(0);transform-origin:left}
+.picks{position:relative;display:flex;gap:8px;justify-content:center;margin-top:14px}
+.pick{width:64px;height:64px;padding:4px;border:2px solid transparent;border-radius:14px;background:rgba(255,255,255,.12);cursor:pointer;display:grid;place-items:center}
+.pick:hover{background:rgba(255,255,255,.2)}
+.pick[aria-pressed=true]{border-color:#fff;background:rgba(255,255,255,.24)}
+.pick img{width:52px;height:52px;object-fit:contain}
+.sws[hidden]{display:none}
+@media(min-width:961px){.picks{position:absolute;right:0;top:44%;transform:translateY(-50%);flex-direction:column;margin:0;z-index:1}}
 .ar-tools{position:relative;display:flex;align-items:center;justify-content:center;gap:10px 22px;flex-wrap:wrap;margin-top:14px}
 .ar-hint{font-size:.95rem;color:#e3e7f6}
 .sws{display:flex;gap:4px}
@@ -420,6 +427,6 @@ a.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;col
 @media(max-width:960px){
   .arhero-grid{grid-template-columns:1fr;gap:12px;min-height:0;padding-top:36px;padding-bottom:36px}
   .ar-stage{min-height:0}
-  .ar-stage model-viewer{flex:none;height:min(66vh,520px);min-height:400px}
+  .ar-stage model-viewer{flex:none;height:min(56vh,520px);min-height:360px}
   .ar-stage::before{width:min(420px,96%)}
 }

@@ -30,10 +30,10 @@
       <p class="lead">I turn your product into a 3D model. People can turn it around on your website, then use their phone to see it at real size in their own space.</p>
       <div class="cta-row"><a class="btn btn-primary" href="mailto:bryant.lifemasterusa@gmail.com?subject=3D%20and%20AR%20enquiry&amp;body=Product%3A%0D%0AWebsite%20or%20shop%20link%3A%0D%0ADo%20you%20have%20photos%2C%20drawings%20or%20a%203D%20file%3F%0D%0A">Ask about 3D and AR <span class="arr" aria-hidden="true">→</span></a><a class="btn btn-ghost" href="#included">See what's included</a></div>
       <div class="ar-qr"><img src="assets/3d/qr-ar.svg" alt="QR code that opens this page on your phone" width="104" height="104">
-        <p><b>Try it in your room.</b> Scan this with your phone, then tap &ldquo;View in your room&rdquo;.</p></div></div>
+        <p><b>Try it in your room.</b> Scan this with your phone, pick a product, then tap &ldquo;View in your room&rdquo;.</p></div></div>
     <div class="ar-stage" id="ar">
       <model-viewer id="arview" src="assets/3d/suitcase.glb" poster="assets/3d/suitcase-poster.webp"
-        alt="Orange four-wheel suitcase with its handle up, as a 3D model you can turn around"
+        alt="Four-wheel suitcase with its handle up, as a 3D model you can turn around"
         ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed" camera-controls touch-action="pan-y" disable-zoom
         camera-orbit="28deg 76deg 100%" min-camera-orbit="auto 40deg auto" max-camera-orbit="auto 95deg auto"
         environment-image="neutral" exposure="1.05" shadow-intensity="1" shadow-softness=".9" interaction-prompt="none">
@@ -41,8 +41,8 @@
         <div slot="progress-bar" class="ar-bar" aria-hidden="true"><i></i></div>
       </model-viewer>
       <button type="button" class="btn btn-primary ar-btn" id="argo" hidden>View in your room</button>
-      <div class="ar-tools"><span class="ar-hint" id="arhint">Drag to turn it</span>
-        <div class="sws" role="group" aria-label="Suitcase color"><button type="button" class="sw" data-color="" aria-pressed="true" style="--c:#ffb300"><span class="sr">Orange</span></button><button type="button" class="sw" data-color="#1f5a3c" aria-pressed="false" style="--c:#1f5a3c"><span class="sr">Forest</span></button><button type="button" class="sw" data-color="#b5421e" aria-pressed="false" style="--c:#b5421e"><span class="sr">Clay</span></button><button type="button" class="sw" data-color="#e9dfc9" aria-pressed="false" style="--c:#e9dfc9"><span class="sr">Cream</span></button><button type="button" class="sw" data-color="#23282b" aria-pressed="false" style="--c:#23282b"><span class="sr">Ink</span></button></div></div>
+      <div class="picks" role="group" aria-label="Choose a product"><button type="button" class="pick" data-id="suitcase" data-src="assets/3d/suitcase.glb" data-orbit="28deg 76deg 100%" data-alt="Four-wheel suitcase with its handle up, as a 3D model you can turn around" data-size="Suitcase, 1.05 m tall" aria-pressed="true"><img src="assets/3d/thumb-suitcase.webp" alt="" width="52" height="52"><span class="sr">Suitcase</span></button><button type="button" class="pick" data-id="pouch" data-src="assets/3d/pouch-sour-mix.glb" data-orbit="24deg 80deg 100%" data-alt="Candy pouch with a clear window and sweets inside, as a 3D model you can turn around" data-size="Candy pouch, 20 cm tall" aria-pressed="false"><img src="assets/3d/thumb-pouch.webp" alt="" width="52" height="52"><span class="sr">Candy pouch</span></button><button type="button" class="pick" data-id="chair" data-src="assets/3d/chair.glb" data-orbit="32deg 74deg 100%" data-alt="Dining chair with walnut legs and a padded seat, as a 3D model you can turn around" data-size="Dining chair, 78 cm tall" aria-pressed="false"><img src="assets/3d/thumb-chair.webp" alt="" width="52" height="52"><span class="sr">Dining chair</span></button><button type="button" class="pick" data-id="lamp" data-src="assets/3d/lamp.glb" data-orbit="28deg 80deg 100%" data-alt="Floor lamp with three wooden legs and a fabric shade, as a 3D model you can turn around" data-size="Floor lamp, 1.56 m tall" aria-pressed="false"><img src="assets/3d/thumb-lamp.webp" alt="" width="52" height="52"><span class="sr">Floor lamp</span></button></div>
+      <div class="ar-tools"><span class="ar-hint" id="arhint" aria-live="polite">Suitcase, 1.05 m tall. Drag to turn it.</span><div class="sws" data-for="suitcase" role="group" aria-label="Suitcase color"><button type="button" class="sw" data-set="" aria-pressed="true" style="--c:#ffb300" title="Orange"><span class="sr">Orange</span></button><button type="button" class="sw" data-set="#1f5a3c" aria-pressed="false" style="--c:#1f5a3c" title="Forest"><span class="sr">Forest</span></button><button type="button" class="sw" data-set="#b5421e" aria-pressed="false" style="--c:#b5421e" title="Clay"><span class="sr">Clay</span></button><button type="button" class="sw" data-set="#e9dfc9" aria-pressed="false" style="--c:#e9dfc9" title="Cream"><span class="sr">Cream</span></button><button type="button" class="sw" data-set="#23282b" aria-pressed="false" style="--c:#23282b" title="Ink"><span class="sr">Ink</span></button></div><div class="sws" data-for="pouch" role="group" aria-label="Flavor" hidden><button type="button" class="sw" data-set="pouch-sour-mix.glb" aria-pressed="true" style="--c:#4b2a8c" title="Sour mix"><span class="sr">Sour mix</span></button><button type="button" class="sw" data-set="pouch-fruit-jellies.glb" aria-pressed="false" style="--c:#f2662b" title="Fruit jellies"><span class="sr">Fruit jellies</span></button></div><div class="sws" data-for="chair" role="group" aria-label="Fabric color" hidden><button type="button" class="sw" data-set="" aria-pressed="true" style="--c:#e6dfc8" title="Cream"><span class="sr">Cream</span></button><button type="button" class="sw" data-set="#8a9a7b" aria-pressed="false" style="--c:#8a9a7b" title="Sage"><span class="sr">Sage</span></button><button type="button" class="sw" data-set="#a8512f" aria-pressed="false" style="--c:#a8512f" title="Rust"><span class="sr">Rust</span></button><button type="button" class="sw" data-set="#3d5a80" aria-pressed="false" style="--c:#3d5a80" title="Blue"><span class="sr">Blue</span></button><button type="button" class="sw" data-set="#3a3d40" aria-pressed="false" style="--c:#3a3d40" title="Charcoal"><span class="sr">Charcoal</span></button></div><div class="sws" data-for="lamp" role="group" aria-label="Shade color" hidden><button type="button" class="sw" data-set="" aria-pressed="true" style="--c:#f6efe0" title="Warm white"><span class="sr">Warm white</span></button><button type="button" class="sw" data-set="#cdb48a" aria-pressed="false" style="--c:#cdb48a" title="Sand"><span class="sr">Sand</span></button><button type="button" class="sw" data-set="#b8603c" aria-pressed="false" style="--c:#b8603c" title="Terracotta"><span class="sr">Terracotta</span></button><button type="button" class="sw" data-set="#6f7440" aria-pressed="false" style="--c:#6f7440" title="Olive"><span class="sr">Olive</span></button></div></div>
     </div></div></section><section id="included"><div class="wrap inc-grid">
     <div><p class="eyebrow rv">What's included</p><h2 class="rv">3D that people can turn, place and trust.</h2><p class="lead rv" style="--d:.06s">This is where I started. Good visuals make a product look worth the price and help customers trust it.</p>
       <div class="best rv" style="--d:.1s"><h3>Who it's for</h3><p>Product brands and online sellers, makers and startups before production, and agencies that need visuals for a client.</p></div></div>
@@ -73,27 +73,39 @@
 <script type="module" src="assets/3d/model-viewer.min.js"></script>
 <script>
 (function(){
-  var v=document.getElementById('arview'),hint=document.getElementById('arhint'),bar=v.querySelector('.ar-bar'),fill=bar.firstElementChild;
-  var sws=[].slice.call(document.querySelectorAll('.sw')),base={};
+  var v=document.getElementById('arview'),hint=document.getElementById('arhint'),go=document.getElementById('argo'),bar=v.querySelector('.ar-bar'),fill=bar.firstElementChild;
+  var all=function(q){return [].slice.call(document.querySelectorAll(q))},picks=all('.pick'),sws=all('.sw'),base={},pick=picks[0],turn=false;
   function say(t){hint.textContent=t}
+  function press(list,on){list.forEach(function(x){x.setAttribute('aria-pressed',x===on)})}
+  function ready(on){sws.forEach(function(b){b.disabled=!on});if(!on)go.hidden=true}
+  function load(src){if(v.getAttribute('src')===src)return;base={};ready(false);bar.hidden=false;v.setAttribute('src',src)}
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){v.setAttribute('auto-rotate','');v.setAttribute('auto-rotate-delay','1500');v.setAttribute('rotation-per-second','14deg')}
   v.addEventListener('progress',function(e){var p=e.detail.totalProgress;fill.style.transform='scaleX('+p+')';bar.hidden=p===1});
   v.addEventListener('error',function(){bar.hidden=true;say('The 3D model could not load. Please reload the page.')});
   v.addEventListener('ar-status',function(e){if(e.detail.status==='failed')say('AR could not start on this phone.')});
-  function paint(b){
+  function paint(color){
     v.model.materials.forEach(function(m){
       if(m.name.indexOf('body')!==0)return;
       var p=m.pbrMetallicRoughness;
       if(!base[m.name])base[m.name]=p.baseColorFactor.slice();
-      p.setBaseColorFactor(b.dataset.color||base[m.name]);
+      p.setBaseColorFactor(color||base[m.name]);
     });
-    sws.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
   }
-  sws.forEach(function(b){b.disabled=true;b.addEventListener('click',function(){paint(b)})});
-  var go=document.getElementById('argo');
+  picks.forEach(function(p){p.addEventListener('click',function(){
+    if(p===pick)return;
+    pick=p;turn=true;press(picks,p);say('Loading '+p.dataset.size.split(',')[0].toLowerCase()+'\u2026');
+    all('.sws').forEach(function(g){g.hidden=g.dataset.for!==p.dataset.id;if(!g.hidden){var b=all('.sws[data-for='+p.dataset.id+'] .sw');press(b,b[0])}});
+    v.setAttribute('alt',p.dataset.alt);load(p.dataset.src);
+  })});
+  sws.forEach(function(b){b.addEventListener('click',function(){
+    press([].slice.call(b.parentNode.children),b);
+    if(/glb$/.test(b.dataset.set))load('assets/3d/'+b.dataset.set);else paint(b.dataset.set);
+  })});
+  ready(false);
   go.addEventListener('click',function(){v.activateAR()});
   v.addEventListener('load',function(){
-    sws.forEach(function(b){b.disabled=false});
+    ready(true);say(pick.dataset.size+'. Drag to turn it.');
+    if(turn){turn=false;v.resetTurntableRotation(0);v.setAttribute('camera-orbit',pick.dataset.orbit);v.updateComplete.then(function(){v.jumpCameraToGoal()})}
     setTimeout(function(){go.hidden=!v.canActivateAR},400);
   });
 })();
