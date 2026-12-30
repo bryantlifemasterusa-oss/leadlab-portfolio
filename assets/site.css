@@ -395,6 +395,9 @@ a.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;col
 .arhero h1{font-size:clamp(2.3rem,4.7vw,3.8rem);color:#fff}
 .arhero .lead{font-size:1.16rem;margin:20px 0 30px;max-width:31em;color:#e3e7f6}
 .arhero-text{position:relative;z-index:1}
+.arhero .lead{margin-bottom:14px}
+.ar-bulk{font-size:1.22rem;line-height:1.45;color:#fff;margin-bottom:28px;max-width:25em}
+.ar-bulk b{display:block;color:var(--clay-soft)}
 .ar-qr{display:none;align-items:center;gap:18px;margin-top:28px;max-width:25em}
 .ar-qr img{border-radius:10px;flex:none}
 .ar-qr p{color:#e3e7f6;font-size:.98rem;line-height:1.5}
@@ -429,4 +432,20 @@ a.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;col
   .ar-stage{min-height:0}
   .ar-stage model-viewer{flex:none;height:min(56vh,520px);min-height:360px}
   .ar-stage::before{width:min(420px,96%)}
+}
+
+/* 3D and AR page: whole catalogs */
+.bulk-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.bulk .inc{margin:26px 0 30px}
+.bulk .inc li{padding:16px 0}
+.wall{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{display:grid;place-items:center;aspect-ratio:1;border-radius:18px;background:#dde5f8;transition:transform .2s var(--ease),background .2s}
+.tile:hover{transform:translateY(-4px);background:#c9d6f5}
+.tile img{width:88%;height:88%;object-fit:contain}
+.wall-note{margin-top:16px;color:var(--ink-2);font-size:.98rem}
+@media(max-width:960px){
+  .arhero .btn-ghost{display:none}
+  .bulk-grid{grid-template-columns:1fr;gap:36px}
+  .wall{gap:8px}
+  .tile{border-radius:12px}
 }
