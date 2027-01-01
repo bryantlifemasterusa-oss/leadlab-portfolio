@@ -449,3 +449,15 @@ a.lnk{display:inline-flex;align-items:center;min-height:44px;font-weight:700;col
   .wall{gap:8px}
   .tile{border-radius:12px}
 }
+
+/* profile strip under each project */
+.byline{grid-column:1/-1;display:flex;align-items:center;gap:16px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line)}
+.case-grid>.byline,.webc-grid>.byline{margin-top:-20px}
+.byline img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.byline p{margin:0;flex:1;line-height:1.4}
+.byline b{display:block;font-size:1.05rem}
+.byline span{color:var(--ink-2);font-size:.95rem}
+.byline div{display:flex;gap:22px}
+.byline a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--clay-dark);text-underline-offset:4px}
+@media(max-width:960px){.case-grid>.byline,.webc-grid>.byline{margin-top:0}#furniture .byline{order:3}}
+@media(max-width:640px){.byline{flex-wrap:wrap;margin-top:32px}.byline div{flex-basis:100%;padding-left:80px;margin-top:-12px}.byline p{flex-basis:0}}
